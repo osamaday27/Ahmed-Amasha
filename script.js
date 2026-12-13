@@ -20,7 +20,11 @@ if (menuBtn && nav) {
 
 const sections = document.querySelectorAll('main section[id]');
 const navLinks = document.querySelectorAll('.nav a');
+const header = document.getElementById('header');
+const syncHeader = () => header && header.classList.toggle('scrolled', window.scrollY > 40);
+syncHeader();
 window.addEventListener('scroll', () => {
+  syncHeader();
   let current = '';
   sections.forEach(sec => {
     const top = sec.offsetTop - 120;

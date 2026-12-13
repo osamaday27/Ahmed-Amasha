@@ -10,98 +10,105 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@700;800;900&family=El+Messiri:wght@600;700&family=Bebas+Neue&family=Manrope:wght@500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div class="noise"></div>
-  <div class="cursor-glow"></div>
 
   <header class="header" id="header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home">Ahmed <span>Amasha</span></a>
-      <nav class="nav" id="nav">
-        <a href="#home" class="active">الرئيسية</a>
-        <a href="#about">من أنا</a>
-        <a href="#services">الخدمات</a>
-        <a href="#skills">المهارات</a>
-        <a href="#work">المشاريع</a>
-        <a href="#pricing">الأسعار</a>
-        <a href="#contact">تواصل معي</a>
-      </nav>
-      <a class="nav-cta" href="#contact">ابدأ مشروعك <i class="bi bi-arrow-up-left"></i></a>
+    <div class="container header-top">
+      <a class="brand" href="#home">
+        <span class="brand-mark"><i class="bi bi-code-slash"></i></span>
+        <span class="brand-name">Ahmed Amasha</span>
+      </a>
+      <a class="header-status" href="#contact">
+        <span class="dot"></span>
+        متاح لاستقبال مشاريع جديدة
+        <i class="bi bi-arrow-up-left"></i>
+      </a>
+      <div class="header-socials">
+        <a href="https://github.com/osamaday27" target="_blank" rel="noopener" aria-label="GitHub"><i
+            class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/ahmed-amasha-349a41405" target="_blank" rel="noopener"
+          aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://wa.me/201090718857" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+            class="bi bi-whatsapp"></i></a>
+      </div>
       <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة"><i class="bi bi-list"></i></button>
     </div>
+    <nav class="nav" id="nav">
+      <a href="#home" class="active">الرئيسية</a>
+      <a href="#about">من أنا</a>
+      <a href="#work">المشاريع</a>
+      <a href="#services">الخدمات</a>
+      <a href="#skills">المهارات</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#contact">تواصل معي <span class="nav-dot"></span></a>
+    </nav>
   </header>
 
   <main>
 
     <!-- ============ HERO ============ -->
     <section class="hero" id="home">
-      <div class="hero-bg-grid"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="status"><span></span> متاح لاستقبال مشاريع جديدة</div>
-          <p class="eyebrow">مهندس برمجيات · مطور Full Stack</p>
-          <h1>أبني منتجات رقمية<br><em>تخدم شغلك فعلاً.</em></h1>
-          <p class="lead">أنا أحمد أسامة عماشة، أصمم وأطوّر مواقع ومتاجر وأنظمة إدارة وتطبيقات ويب — بأداء سريع، تجربة
-            استخدام واضحة، وبنية تقنية جاهزة للنمو مع مشروعك.</p>
+      <div class="container hero-inner">
+        <div class="hero-word" aria-hidden="true">WELCOME</div>
+
+        <div class="hero-photo">
+          <img src="1.PNG" alt="أحمد أسامة عماشة">
+        </div>
+
+        <p class="hero-intro">مهندس برمجيات ومطور Full Stack مقيم في مصر، متخصص في المواقع والمتاجر وأنظمة الإدارة.
+          <a href="#about">اعرف أكتر عني.</a>
+        </p>
+
+        <div class="hero-copy">
+          <h1><small>أهلاً، أنا</small>أحمد عماشة.</h1>
+          <p class="lead">أصمم وأطوّر مواقع ومتاجر وأنظمة إدارة وتطبيقات ويب — بأداء سريع، تجربة استخدام واضحة،
+            وبنية تقنية جاهزة للنمو مع مشروعك.</p>
           <div class="hero-actions">
-            <a class="btn primary" href="#contact">ابدأ مشروعك دلوقتى <i class="bi bi-arrow-left"></i></a>
-            <a class="btn ghost" href="#work">شاهد أعمالي</a>
-          </div>
-          <div class="mini-stats">
-            <div><strong>6+</strong><span>مشاريع منفّذة</span></div>
-            <div><strong>4</strong><span>خدمات متكاملة</span></div>
-            <div><strong>100%</strong><span>تسليم واضح ومتابعة</span></div>
+            <a class="btn primary" href="#contact">ابدأ مشروعك</a>
+            <a class="btn light" href="#work">شاهد أعمالي</a>
           </div>
         </div>
 
-        <div class="hero-art reveal">
-          <div class="portrait-shell">
-            <div class="portrait-bg"></div>
-            <img src="1.PNG" alt="أحمد أسامة عماشة"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'">
-            <div class="photo-placeholder"><i class="bi bi-person-fill"></i><span>ضع صورتك هنا<br><b>1.PNG</b></span>
-            </div>
-          </div>
-          <div class="badge badge-one"><i class="bi bi-patch-check-fill"></i>
-            <div><small>جودة الكود</small><b>موثوقة</b></div>
-          </div>
-          <div class="badge badge-two"><i class="bi bi-lightning-charge-fill"></i>
-            <div><small>سرعة التنفيذ</small><b>من الفكرة حتى الإطلاق</b></div>
-          </div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
+        <button class="hero-feature" type="button" data-project="snefro-clothing-store">
+          <img src="assets/projects/snefro-clothing-store/cover.PNG" alt="Snefro Store">
+          <span class="feature-play"><i class="bi bi-arrow-up-left"></i></span>
+          <span class="feature-title">SNEFRO<small>متجر ملابس متكامل</small></span>
+          <span class="feature-label">أحدث مشروع</span>
+        </button>
+
+        <div class="hero-based">
+          <i class="bi bi-geo-alt"></i>
+          <span>مقيم<br>في مصر</span>
         </div>
       </div>
 
-      <div class="tech-marquee" aria-label="التقنيات المستخدمة">
-        <div class="track">
-          <span>حلول تطبيقات الموبايل
-          </span><i> </i><span>صناعة وتطوير تطبيقات الويب</span><i> </i><span>حلول رقمية</span><i> </i>
-          <span>تصميمات الجرافيك
-          </span><i> </i><span>صناعة البرمجيات</span><i> </i><span>تطوير تطبيقات الويب
-          </span><i> </i>
-          <span>تطوير تطبيقات الويب
-          </span><i> </i><span>الدورات والتدريب التقني
-          </span><i> </i><span>صناعة وتطوير تطبيقات الويب</span><i> </i><span>حلول رقمية</span><i> </i>
-          <span>تصميمات الجرافيك
-          </span><i> </i><span>صناعة تطبيقات الويب والموبيل</span><i> </i><span>حلول برمجية
-          </span><i> </i>
-          <span>تطوير تطبيقات الويب
-          </span><i> </i><span>تصميمات الجرافيك
-          </span><i> </i><span>الدورات والتدريب التقني
-          </span><i> </i>
-          <span>تصميمات الجرافيك
-          </span><i> </i><span>الدورات والتدريب التقني
-          </span><i> </i><span>حلول رقمية</span><i> </i><span>تطوير تطبيقات الويب
+      <svg class="hero-curve" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M1440,0 C1050,150 500,190 0,195 L0,200 L1440,200 Z" />
+      </svg>
+    </section>
 
-            حلول تطبيقات الموبايل
-          </span><i> </i>
+    <!-- ============ EXPLORE ============ -->
+    <section class="explore">
+      <div class="container">
+        <h2 class="explore-title reveal">إيه نوع المشروع اللي في دماغك؟</h2>
+        <div class="explore-row reveal">
+          <a href="#work" class="explore-item"><span class="new-dot"></span><i class="bi bi-shop"></i><span>متاجر
+              إلكترونية</span></a>
+          <a href="#work" class="explore-item"><i class="bi bi-buildings"></i><span>أنظمة إدارة</span></a>
+          <a href="#work" class="explore-item"><i class="bi bi-mortarboard"></i><span>منصات تعليمية</span></a>
+          <a href="#work" class="explore-item"><i class="bi bi-hospital"></i><span>أنظمة مستشفيات</span></a>
+          <a href="#work" class="explore-item"><i class="bi bi-receipt"></i><span>نقاط البيع</span></a>
+          <a href="#work" class="explore-item"><i class="bi bi-people"></i><span>إدارة العملاء</span></a>
+          <a href="#services" class="explore-item"><i class="bi bi-phone"></i><span>تطبيقات موبايل</span></a>
+          <a href="#services" class="explore-item"><i class="bi bi-bezier2"></i><span>تصميم جرافيك</span></a>
+          <a href="#services" class="explore-item more"><i class="bi bi-arrow-left"></i><span>اكتشف
+              المزيد</span></a>
         </div>
       </div>
     </section>
@@ -109,32 +116,51 @@
     <!-- ============ ABOUT ============ -->
     <section class="section about" id="about">
       <div class="container about-grid">
-        <div class="section-label reveal"><span>01</span> من أنا</div>
         <div class="about-content reveal">
-          <h2>أحوّل الأفكار إلى <span>تجارب رقمية موثوقة.</span></h2>
-          <div class="about-columns">
-            <p>بجمع بين احترافية شغل الواجهات الأمامية وقوة بناء الأنظمة الخلفية، عشان أطلعلك بمنتج متكامل من أول واجهة
-              المستخدم لحد قاعدة البيانات ومنطق العمل بالكامل.</p>
-            <p>طريقتي في الشغل واضحة وبسيطة: أفهم مشكلتك الأول، أقترحلك الحل المناسب، أبني بكود نضيف وسهل إني أطوّر عليه
-              بعدين، وأسلّمك منتج بيشتغل فعلاً والمستخدم بيستمتع وهو بيستخدمه.</p>
+          <div class="section-label"><span>01</span> من أنا</div>
+          <h2 class="display">
+            <span>أحوّل</span>
+            <span class="indent">الأفكار</span>
+            <span class="gold">لمنتجات حقيقية.</span>
+          </h2>
+          <p>بجمع بين احترافية شغل الواجهات الأمامية وقوة بناء الأنظمة الخلفية، عشان أطلعلك بمنتج متكامل من أول واجهة
+            المستخدم لحد قاعدة البيانات ومنطق العمل. طريقتي واضحة: أفهم مشكلتك، أقترح الحل المناسب، أبني بكود نضيف،
+            وأسلّمك منتج بيشتغل فعلاً.</p>
+          <div class="mini-stats">
+            <div><strong>12+</strong><span>مشروع منفّذ</span></div>
+            <div><strong>4</strong><span>خدمات متكاملة</span></div>
+            <div><strong>100%</strong><span>تسليم واضح ومتابعة</span></div>
           </div>
-          <div class="principles">
-            <div><i class="bi bi-gem"></i>
-              <h3>الجودة أولًا</h3>
-              <p>كود نظيف، منظّم، وسهل التطوير عليه لاحقًا.</p>
-            </div>
-            <div><i class="bi bi-speedometer2"></i>
-              <h3>الأداء والسرعة</h3>
-              <p>تجربة سريعة على جميع الأجهزة، من أول ثانية تحميل.</p>
-            </div>
-            <div><i class="bi bi-diagram-3"></i>
-              <h3>قابلية التوسع</h3>
-              <p>بنية تقنية مصممة لتكبر مع نمو مشروعك، لا تعيقه.</p>
-            </div>
-          </div>
+          <a class="btn outline" href="#work">استكشف المشاريع <i class="bi bi-arrow-left"></i></a>
+        </div>
+
+        <div class="about-mosaic reveal" aria-hidden="true">
+          <div class="tile lit"><img src="assets/projects/snefro-clothing-store/cover.PNG" alt=""></div>
+          <div class="tile"><img src="assets/projects/theqa/cover.PNG" alt=""></div>
+          <div class="tile lit tall"><img src="assets/projects/hospital-system/cover.PNG" alt=""></div>
+          <div class="tile"><img src="assets/projects/nile-noir-hotel/cover.PNG" alt=""></div>
+          <div class="tile lit"><img src="assets/projects/neo-pos-system/cover.PNG" alt=""></div>
+          <div class="tile wide lit"><img src="assets/projects/appnabra-education-platform/cover.PNG" alt=""></div>
+          <div class="tile"><img src="assets/projects/neo-gym-system/cover.PNG" alt=""></div>
+        </div>
+      </div>
+
+      <div class="container principles reveal">
+        <div><i class="bi bi-gem"></i>
+          <h3>الجودة أولًا</h3>
+          <p>كود نظيف، منظّم، وسهل التطوير عليه لاحقًا.</p>
+        </div>
+        <div><i class="bi bi-speedometer2"></i>
+          <h3>الأداء والسرعة</h3>
+          <p>تجربة سريعة على جميع الأجهزة، من أول ثانية تحميل.</p>
+        </div>
+        <div><i class="bi bi-diagram-3"></i>
+          <h3>قابلية التوسع</h3>
+          <p>بنية تقنية مصممة لتكبر مع نمو مشروعك، لا تعيقه.</p>
         </div>
       </div>
     </section>
+
 
     <section class="work" id="work">
       <div class="container">
