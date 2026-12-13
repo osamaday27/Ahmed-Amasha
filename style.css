@@ -27,8 +27,10 @@
   /* --- status --- */
   --success: #3fbf6b;
   --coral: #ef6a5a;
-  --display: "El Messiri", "Cairo", serif;
-  --heavy: "Cairo", "Tajawal", sans-serif;
+  --display: "Alexandria", "IBM Plex Sans Arabic", sans-serif;
+  --heavy: "Alexandria", "IBM Plex Sans Arabic", sans-serif;
+  --radius: 6px;
+  --radius-sm: 4px;
   --max: 1180px;
 }
 * {
@@ -41,7 +43,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Tajawal", "Manrope", sans-serif;
+  font-family: "IBM Plex Sans Arabic", "Manrope", sans-serif;
   overflow-x: hidden;
 }
 a {
@@ -72,7 +74,7 @@ img {
   justify-content: center;
   gap: 10px;
   border: 0;
-  border-radius: 50px;
+  border-radius: var(--radius);
   padding: 14px 26px;
   font-size: 14px;
   font-weight: 800;
@@ -141,7 +143,7 @@ img {
 .brand-mark {
   width: 36px;
   height: 36px;
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   background: var(--accent);
   color: var(--ink);
   display: grid;
@@ -155,7 +157,7 @@ img {
   min-width: 340px;
   justify-content: space-between;
   background: rgba(255, 255, 255, 0.28);
-  border-radius: 50px;
+  border-radius: var(--radius);
   padding: 10px 20px;
   font-size: 13.5px;
   transition: 0.25s;
@@ -307,7 +309,7 @@ img {
   font-family: var(--heavy);
   font-weight: 900;
   font-size: clamp(50px, 6vw, 86px);
-  line-height: 1;
+  line-height: 1.2;
   margin: 0;
   letter-spacing: -1px;
   text-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
@@ -317,7 +319,7 @@ img {
   font-size: 0.32em;
   font-weight: 700;
   letter-spacing: 0;
-  margin-bottom: 8px;
+  margin-bottom: 14px;
   opacity: 0.9;
 }
 .lead {
@@ -340,7 +342,7 @@ img {
   aspect-ratio: 16 / 9;
   border: 0;
   padding: 0;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--dark);
   box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
   cursor: pointer;
@@ -355,14 +357,14 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: var(--radius);
   display: block;
 }
 .hero-feature::after {
   content: "";
   position: absolute;
   inset: 0;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.6));
 }
 .feature-play {
@@ -372,7 +374,7 @@ img {
   transform: translate(-50%, -70%);
   width: 46px;
   height: 46px;
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   background: rgba(255, 255, 255, 0.9);
   color: var(--ink);
   display: grid;
@@ -393,7 +395,7 @@ img {
 }
 .feature-title small {
   display: block;
-  font-family: "Tajawal", sans-serif;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
   font-size: 12px;
   font-weight: 700;
   color: #fff;
@@ -458,7 +460,7 @@ img {
   gap: 14px;
   text-align: center;
   padding: 8px 4px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   transition: 0.25s;
 }
 .explore-item i {
@@ -501,7 +503,7 @@ img {
 .section-label span {
   color: var(--ink);
   background: var(--accent);
-  border-radius: 50px;
+  border-radius: var(--radius-sm);
   padding: 3px 10px;
   font-size: 11px;
 }
@@ -538,7 +540,7 @@ h2 em {
 .display {
   position: relative;
   font-size: clamp(42px, 5vw, 70px);
-  line-height: 1.05;
+  line-height: 1.25;
   margin: 22px 0 30px;
 }
 .display span {
@@ -595,7 +597,7 @@ h2 em {
   gap: 12px;
 }
 .tile {
-  border-radius: 12px;
+  border-radius: var(--radius);
   overflow: hidden;
   background: var(--soft-2);
 }
@@ -675,7 +677,7 @@ h2 em {
 }
 .project-card {
   background: #fff;
-  border-radius: 16px;
+  border-radius: var(--radius);
   overflow: hidden;
   cursor: pointer;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
@@ -726,7 +728,7 @@ h2 em {
   top: 14px;
   left: 14px;
   background: var(--accent);
-  border-radius: 30px;
+  border-radius: var(--radius-sm);
   padding: 5px 11px;
   color: var(--ink);
   font-size: 11px;
@@ -788,7 +790,7 @@ h2 em {
 .service-card {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: var(--radius);
   padding: 40px;
   position: relative;
   transition: 0.3s;
@@ -812,7 +814,7 @@ h2 em {
 .service-icon {
   width: 56px;
   height: 56px;
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   background: var(--accent);
   display: grid;
   place-items: center;
@@ -877,7 +879,7 @@ h2 em {
 .stack-card {
   background: #fff;
   padding: 30px;
-  border-radius: 18px;
+  border-radius: var(--radius);
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
 }
 .stack-title {
@@ -901,7 +903,7 @@ h2 em {
 }
 .pills span {
   border: 1px solid var(--line);
-  border-radius: 50px;
+  border-radius: var(--radius-sm);
   padding: 8px 14px;
   font-size: 13px;
   font-weight: 500;
@@ -917,7 +919,7 @@ h2 em {
 .process-step {
   position: relative;
   padding: 30px 26px;
-  border-radius: 18px;
+  border-radius: var(--radius);
   border: 1px solid var(--line);
 }
 .process-step > span {
@@ -970,7 +972,7 @@ h2 em {
 }
 .price-card {
   background: #fff;
-  border-radius: 20px;
+  border-radius: var(--radius);
   padding: 36px;
   position: relative;
   display: flex;
@@ -991,7 +993,7 @@ h2 em {
   background: var(--accent);
   color: var(--ink);
   padding: 6px 14px;
-  border-radius: 20px;
+  border-radius: var(--radius);
   font-size: 12px;
   font-weight: 800;
 }
@@ -1062,7 +1064,7 @@ h2 em {
   display: block;
   text-align: center;
   border: 1.5px solid var(--text);
-  border-radius: 50px;
+  border-radius: var(--radius);
   padding: 13px;
   font-size: 14px;
   font-weight: 800;
@@ -1084,7 +1086,7 @@ h2 em {
 .addons {
   margin-top: 30px;
   background: #fff;
-  border-radius: 18px;
+  border-radius: var(--radius);
   display: grid;
   grid-template-columns: 1fr repeat(3, 1fr);
   align-items: center;
@@ -1151,7 +1153,7 @@ h2 em {
 .faq-item button i {
   width: 32px;
   height: 32px;
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   background: var(--soft);
   display: grid;
   place-items: center;
@@ -1183,7 +1185,7 @@ h2 em {
   overflow: hidden;
   background: linear-gradient(160deg, var(--hero-top), var(--hero-bottom));
   color: #fff;
-  border-radius: 28px;
+  border-radius: var(--radius);
   padding: 64px;
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
@@ -1246,7 +1248,7 @@ h2 em {
   gap: 0.7rem;
   background: rgba(255, 255, 255, 0.25);
   padding: 0.5rem 1.4rem;
-  border-radius: 60px;
+  border-radius: var(--radius);
   font-size: 0.9rem;
   font-weight: 700;
 }
@@ -1298,7 +1300,7 @@ h2 em {
   font-size: 1.05rem;
   font-weight: 800;
   padding: 0.95rem 2rem;
-  border-radius: 60px;
+  border-radius: var(--radius);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
   transition: 0.25s;
   margin-top: 6px;
@@ -1327,7 +1329,7 @@ h2 em {
 .contact-socials a {
   background: #fff;
   color: var(--ink);
-  border-radius: 50px;
+  border-radius: var(--radius);
   padding: 9px 16px;
   font-size: 13px;
   font-weight: 700;
@@ -1370,7 +1372,7 @@ footer {
 .socials a {
   width: 40px;
   height: 40px;
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   background: var(--dark-2);
   display: grid;
   place-items: center;
@@ -1408,7 +1410,7 @@ footer {
   align-items: center;
   font-size: 14px;
   font-weight: 800;
-  border-radius: 50px;
+  border-radius: var(--radius);
   box-shadow: 0 14px 35px rgba(0, 0, 0, 0.2);
 }
 .wa-float i {
@@ -1449,7 +1451,7 @@ footer {
   overflow: auto;
   margin: 20px auto;
   background: #fff;
-  border-radius: 22px;
+  border-radius: var(--radius);
   padding: 44px;
 }
 .project-modal-close {
@@ -1458,7 +1460,7 @@ footer {
   z-index: 5;
   width: 42px;
   height: 42px;
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   border: 0;
   background: var(--accent);
   color: var(--ink);
@@ -1490,7 +1492,7 @@ footer {
 }
 .project-shot {
   aspect-ratio: 16/10;
-  border-radius: 14px;
+  border-radius: var(--radius);
   overflow: hidden;
   position: relative;
   background: var(--soft);
@@ -1678,7 +1680,7 @@ body.modal-open {
   }
   .contact-box {
     padding: 40px 22px;
-    border-radius: 22px;
+    border-radius: var(--radius);
   }
   .contact-box::before {
     font-size: 150px;
