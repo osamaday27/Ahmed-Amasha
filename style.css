@@ -220,7 +220,7 @@ img {
   height: 6px;
   border-radius: 50%;
   background: var(--coral);
-  margin-right: 4px;
+  margin-inline-start: 4px;
   vertical-align: middle;
 }
 .menu-btn {
@@ -294,9 +294,9 @@ img {
 .hero-intro {
   position: absolute;
   top: 160px;
-  left: 0;
+  inset-inline-end: 0;
   max-width: 290px;
-  text-align: left;
+  text-align: end;
   font-size: 15px;
   line-height: 1.8;
   margin: 0;
@@ -309,7 +309,7 @@ img {
 }
 .hero-copy {
   position: absolute;
-  right: 0;
+  inset-inline-start: 0;
   bottom: 170px;
   max-width: 390px;
   z-index: 3;
@@ -345,7 +345,7 @@ img {
 
 .hero-feature {
   position: absolute;
-  left: 30px;
+  inset-inline-end: 30px;
   top: 47%;
   width: 300px;
   aspect-ratio: 16 / 9;
@@ -413,15 +413,23 @@ img {
 .feature-label {
   position: absolute;
   top: 0;
-  left: -30px;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
+  white-space: nowrap;
   font-size: 13px;
   opacity: 0.9;
 }
+/* label sits on the outer side of the card */
+html[dir="rtl"] .feature-label {
+  left: -30px;
+}
+html[dir="ltr"] .feature-label {
+  right: -30px;
+  transform: none;
+}
 .hero-based {
   position: absolute;
-  left: 30px;
+  inset-inline-end: 30px;
   bottom: 110px;
   display: flex;
   align-items: center;
@@ -489,7 +497,7 @@ img {
 .new-dot {
   position: absolute;
   top: 6px;
-  left: 28%;
+  inset-inline-end: 28%;
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -557,11 +565,11 @@ h2 em {
   color: var(--text);
 }
 .display .indent {
-  padding-right: 0.6em;
+  padding-inline-start: 0.6em;
 }
 .display .gold {
   color: var(--accent-text);
-  padding-right: 1.1em;
+  padding-inline-start: 1.1em;
 }
 .display::before {
   content: "";
@@ -571,7 +579,7 @@ h2 em {
   border-radius: 50%;
   border: 2px dashed var(--line-strong);
   top: 0.4em;
-  right: 1.2em;
+  inset-inline-start: 1.2em;
   z-index: -1;
 }
 .about-content > p {
@@ -620,7 +628,7 @@ h2 em {
   transition: 0.4s;
 }
 .tile.lit {
-  background: var(--accent);
+  background: #d9d5ce; /* light gray instead of yellow */
 }
 .tile.lit img {
   mix-blend-mode: multiply;
@@ -735,7 +743,7 @@ h2 em {
   position: absolute;
   z-index: 3;
   top: 14px;
-  left: 14px;
+  inset-inline-end: 14px;
   background: var(--accent);
   border-radius: var(--radius-sm);
   padding: 5px 11px;
@@ -814,7 +822,7 @@ h2 em {
 }
 .service-num {
   position: absolute;
-  left: 34px;
+  inset-inline-end: 34px;
   top: 30px;
   font-family: "Bebas Neue", sans-serif;
   font-size: 40px;
@@ -855,7 +863,7 @@ h2 em {
   content: "\F26E";
   font-family: "bootstrap-icons";
   color: var(--accent-deep);
-  margin-left: 6px;
+  margin-inline-end: 6px;
 }
 .service-card > a {
   font-size: 13.5px;
@@ -940,7 +948,7 @@ h2 em {
 .process-step > i {
   position: absolute;
   top: 30px;
-  left: 26px;
+  inset-inline-end: 26px;
   font-size: 26px;
   color: var(--body);
 }
@@ -997,7 +1005,7 @@ h2 em {
 .popular-tag {
   position: absolute;
   top: 0;
-  left: 28px;
+  inset-inline-end: 28px;
   transform: translateY(-50%);
   background: var(--accent);
   color: var(--ink);
@@ -1107,8 +1115,8 @@ h2 em {
   font-weight: 800;
 }
 .addons div {
-  border-right: 1px solid var(--line);
-  padding-right: 24px;
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 24px;
 }
 .addons b,
 .addons small {
@@ -1153,7 +1161,7 @@ h2 em {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  text-align: right;
+  text-align: start;
   padding: 24px 0;
   font-size: 17px;
   font-weight: 700;
@@ -1205,7 +1213,7 @@ h2 em {
   content: "HELLO";
   position: absolute;
   bottom: -0.18em;
-  left: -0.03em;
+  inset-inline-end: -0.03em;
   font-family: "Bebas Neue", sans-serif;
   font-size: 260px;
   line-height: 1;
@@ -1408,7 +1416,7 @@ footer {
 
 .wa-float {
   position: fixed;
-  left: 22px;
+  inset-inline-end: 22px;
   bottom: 22px;
   z-index: 900;
   background: var(--accent);
@@ -1625,7 +1633,7 @@ body.modal-open {
   }
   .hero-copy {
     position: relative;
-    right: auto;
+    inset-inline-start: auto;
     bottom: auto;
     margin-top: 14px;
     text-align: center;
@@ -1635,7 +1643,7 @@ body.modal-open {
   }
   .hero-feature {
     position: relative;
-    left: auto;
+    inset-inline-end: auto;
     top: auto;
     margin-top: 34px;
     width: min(340px, 100%);
@@ -1725,7 +1733,7 @@ body.modal-open {
   }
   .wa-float {
     padding: 14px;
-    left: 14px;
+    inset-inline-end: 14px;
     bottom: 14px;
   }
   .project-modal-panel {
@@ -1746,4 +1754,61 @@ body.modal-open {
   .hero-actions .btn {
     flex: 1;
   }
+}
+
+/* ===================== LANGUAGE (EN default / AR) ===================== */
+.lang-toggle {
+  border: 1.5px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: var(--radius-sm);
+  padding: 5px 11px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: 0.2s;
+}
+.lang-toggle:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+.lang-toggle .ar-label {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+/* English: Latin type + mirrored details */
+html[lang="en"] body {
+  font-family: "Manrope", "IBM Plex Sans Arabic", sans-serif;
+}
+html[lang="en"] {
+  --display: "Alexandria", "Manrope", sans-serif;
+}
+html[lang="en"] .hero h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 0.92;
+  font-size: clamp(64px, 7.4vw, 112px);
+}
+html[lang="en"] .hero h1 small {
+  font-family: "Manrope", sans-serif;
+  font-weight: 700;
+  font-size: 0.22em;
+  text-transform: none;
+  letter-spacing: 0;
+}
+html[lang="en"] .hero-curve {
+  transform: scaleX(-1);
+}
+/* arrows are drawn for RTL; flip them in LTR */
+html[dir="ltr"] .bi-arrow-left,
+html[dir="ltr"] .bi-arrow-up-left {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+html[dir="ltr"] .feature-play i {
+  transform: scaleX(-1);
 }
